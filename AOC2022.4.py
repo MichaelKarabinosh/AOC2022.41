@@ -23,9 +23,7 @@ for line in lines:
     if create_list(pairs11, pairs12) in create_list(pairs21, pairs22):
         count += 1
         print(pairs11, pairs12, pairs21, pairs22)
-    if create_list(pairs21, pairs22) in create_list(pairs11, pairs12):
+    elif create_list(pairs21, pairs22) in create_list(pairs11, pairs12):
         print(pairs11, pairs12, pairs21, pairs22)
         count +=1
 print(count)
-print(create_list(2,6))
-print(create_list(4,8))
